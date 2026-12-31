@@ -1,5 +1,7 @@
 # React Native Expo Starter
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Now-0891b2?style=for-the-badge)](https://raw.githack.com/sameerjeez88-max/react-native-expo-starter/main/demo/index.html)
+
 ![React_Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Experience](https://img.shields.io/badge/Experience-22%2B_Years-orange?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/Projects-250%2B-blue?style=for-the-badge)
